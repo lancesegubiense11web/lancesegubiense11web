@@ -40,6 +40,10 @@ p{line-height:1.75}.small{font-size:12px;color:#9a727b}
 .final{background:linear-gradient(145deg,#ef9cac,#d98b9b);color:white}.final h2,.final h3{color:white}
 .hidden{display:none!important}.music{width:100%;margin-top:7px}footer{text-align:center;font:24px Caveat,cursive;color:#a45c6b;padding:22px 0}
 @media(max-width:380px){h1{font-size:50px}.card{padding:20px 15px}.chapter-name{font-size:25px}}
+
+.nav{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.video-memory{margin:14px 0;background:#fff;padding:8px;border-radius:14px}
+.couple-video{display:block;width:100%;max-height:480px;border-radius:10px;background:#fae5ea}
 </style>
 </head>
 <body><div class="page">
@@ -53,7 +57,7 @@ p{line-height:1.75}.small{font-size:12px;color:#9a727b}
 <div class="chapter-list">
 <button class="chapter-button" onclick="openChapter('1')"><span class="chapter-icon">♡</span><span class="chapter-copy"><span class="chapter-num">CHAPTER 01</span><div class="chapter-name">Our First Monthsary</div><div class="chapter-date">August 21 – September 21</div><div class="small">Our beginning, our first memories, and our song.</div></span><span class="arrow">›</span></button>
 <button class="chapter-button" onclick="openChapter('2')"><span class="chapter-icon">♡</span><span class="chapter-copy"><span class="chapter-num">CHAPTER 02</span><div class="chapter-name">Our Second Monthsary</div><div class="chapter-date">September 21 – October 21</div><div class="small">A new chapter with new memories and a new song.</div></span><span class="arrow">›</span></button>
-<button class="chapter-button" onclick="openChapter('3')"><span class="chapter-icon">♡</span><span class="chapter-copy"><span class="chapter-num">CHAPTER 03</span><div class="chapter-name">Our Third Monthsary</div><div class="chapter-date">October 21 – November 21</div><div class="small">Three months of love, support, and growing together.</div></span><span class="arrow">›</span></button> </div></section>
+<button class="chapter-button" onclick="openChapter('3')"><span class="chapter-icon">♡</span><span class="chapter-copy"><span class="chapter-num">CHAPTER 03</span><div class="chapter-name">Our Third Monthsary</div><div class="chapter-date">October 21 – November 21</div><div class="small">Three months of love, support, and growing together.</div></span><span class="arrow">›</span></button> <button class="chapter-button" onclick="openChapter('4')"><span class="chapter-icon">♡</span><span class="chapter-copy"><span class="chapter-num">CHAPTER 04</span><div class="chapter-name">Our Fourth Monthsary</div><div class="chapter-date">November 21 – December 21</div><div class="small">Four months of us, and more memories to come.</div></span><span class="arrow">›</span></button></div></section>
 <section class="card center"><h2>A Little Promise ♡</h2><p>I don't want to forget the little things that make our story ours. Every month, I'll add another chapter here, and our old memories will always have a place.</p><p class="small">Scroll through our story whenever you miss me. ♡</p></section>
 </section>
 
@@ -90,8 +94,8 @@ p{line-height:1.75}.small{font-size:12px;color:#9a727b}
 <div class="nav"><button class="btn secondary" onclick="home()">♡ Back to our chapters</button></div>
 </section>
 <section id="chapter3" class="hidden">
-<div class="nav"><button class="btn secondary" onclick="home()">← All chapters</button><button class="btn secondary" onclick="openChapter('2')">← Open 1st Monthsary</button></div>
-<div class="cover"><div class="small">CHAPTER 03</div><h1>Our Third Monthsary</h1><p>October 21 – November 21</p><div class="heart">♡</div><p>Two months down, and I still choose you.</p></div>
+<div class="nav"><button class="btn secondary" onclick="home()">← All chapters</button><button class="btn secondary" onclick="openChapter('2')">← Open 2nd Monthsary</button></div>
+<div class="cover"><div class="small">CHAPTER 03</div><h1>Our Third Monthsary</h1><p>October 21 – November 21</p><div class="heart">♡</div><p>Three months down, and I still choose you.</p></div>
 <section class="card center"><h2>Happy 3rd Monthsary ♡</h2><h3>My Bear, Isabella</h3><p>Three months of us, and I am so grateful we made it this far.</p><p class="small">August 21 → November 21 · Our story keeps growing</p></section>
 <section class="card"><h2>A New Letter For You ♡</h2><div class="letter"><p>Dear Bear,</p><p>Happy 3rd monthsary po, bebear ko! I'm so happy kasi naabot na natin ang third month natin. Ang saya lang isipin na another month has passed, and we're still here, making memories together.</p><p>Thank you kasi lagi mo akong sinasamahan sa mga trip ko. I'm also happy na naging close ka na rin sa mga friends ko. And kahit nitong month na naging sakitin ako, nandiyan ka pa rin palagi sa tabi ko. You always check on me, worry about me, and remind me to take my medicine. Sobrang thankful ako sa pag-aalaga mo, Bear. Thank you for always being there for me.</p><p>I'm also happy na nakilala na kita sa friends mo na sina Chin and Jaki. Ngayon parang tropa ko na rin sila, hahaha. And most of all, thank you for supporting me during our SCIS days. I appreciated that more than you know. It meant so much to me, and I won't forget it.</p><p>I honestly didn't expect na magugustuhan mo rin ako, and sometimes naiisip ko kung gaano ako kaswerte na ikaw yung kasama ko ngayon. I love you so much, Bear. Thank you for choosing me and for making these three months special.</p><p>Sana mas tumagal pa ang relationship natin, mas maging matatag, at mas marami pa tayong memories na mabuo together. I know the coming months may test us, but I hope we keep choosing each other and face everything together. Kaya natin 'to, Bear. Here's to our fourth month and many more chapters after that.</p><p>Mahal na mahal kita palagi. Mwaaaa! ♡</p><p>— Lancer, ang bf mong makulit pero love ka hihi :&gt;&gt;</p></div></section>
 <section class="card"><h2>Memories From Month Three ♡</h2><p class="small">Six little moments from our third month together.</p><div class="photos"><div class="photo"><img src="month3-1.jpg" alt="Third month memory 1"><div class="caption">A memory with you ♡</div></div><div class="photo"><img src="month3-2.jpg" alt="Third month memory 2"><div class="caption">A memory with you ♡</div></div><div class="photo"><img src="month3-3.jpg" alt="Third month memory 3"><div class="caption">A memory with you ♡</div></div><div class="photo"><img src="month3-4.jpg" alt="Third month memory 4"><div class="caption">A memory with you ♡</div></div><div class="photo"><img src="month3-5.jpg" alt="Third month memory 5"><div class="caption">A memory with you ♡</div></div><div class="photo"><img src="month3-6.jpg" alt="Third month memory 6"><div class="caption">A memory with you ♡</div></div></div></section>
@@ -100,8 +104,34 @@ p{line-height:1.75}.small{font-size:12px;color:#9a727b}
 <section class="card final center"><h2>Until Our Fourth Month...</h2><p>Three months down, and I still want many more with you.</p><p>Whenever we reach another month, I'll come back here and add more of our story. The old chapters will stay, just like the memories they hold.</p><h2>I love you, Bear. ♡</h2><p>— Lancer</p><button class="btn secondary" onclick="home()">Return to our storybook</button></section>
 <div class="nav"><button class="btn secondary" onclick="home()">♡ Back to our chapters</button></div>
 </section>
+<section id="chapter4" class="hidden">
+<div class="nav"><button class="btn secondary" onclick="home()">← All chapters</button><button class="btn secondary" onclick="openChapter('3')">← 3rd Monthsary</button></div>
+<div class="cover"><div class="small">CHAPTER 04</div><h1>Our Fourth Monthsary</h1><p>November 21 – December 21</p><div class="heart">♡</div><p>Four months of us, and I still choose you.</p></div>
+<section class="card center"><h2>Happy 4th Monthsary ♡</h2><h3>My Bear, Isabella</h3><p>Another month, another chapter of our story.</p><p class="small">August 21 → December 21 · Four months together</p></section>
+<section class="card"><h2>A New Letter For You ♡</h2><div class="letter">
+<p>Dear Bear,</p><p>Happy 4th monthsary sa atin, bebear ko! ♡ Another month na naman ang nadagdag sa story natin, and I'm so happy na ikaw pa rin ang kasama ko.</p>
+<p>Thank you sa lahat ng moments natin this month. Kahit simple lang ang mga ginagawa natin, nagiging special pa rin dahil kasama kita. Ang saya lang balikan ng mga pictures at videos natin, lalo na kapag namimiss kita.</p>
+<p>Thank you for being patient with me and for always making me feel loved. I hope alam mo na nandito rin ako para sa'yo, sa masasayang araw at kahit sa mga araw na pagod ka.</p>
+<p>Sana mas marami pa tayong memories, adventures, at tawanan together. I hope we keep choosing each other and growing stronger as a couple. Mahal na mahal kita, Bear. Mwaaaa! ♡</p><p>— Your Lancer, ang bf mong makulit hihi :&gt;&gt;</p>
+</div></section>
+<section class="card"><h2>Memories From Month Four ♡</h2><p class="small">Six little moments from our fourth month together.</p><div class="photos"><div class="photo"><img src="month4-1.jpg" alt="Fourth month memory 1"><div class="caption">A memory with you ♡</div></div><div class="photo"><img src="month4-2.jpg" alt="Fourth month memory 2"><div class="caption">A memory with you ♡</div></div><div class="photo"><img src="month4-3.jpg" alt="Fourth month memory 3"><div class="caption">A memory with you ♡</div></div><div class="photo"><img src="month4-4.jpg" alt="Fourth month memory 4"><div class="caption">A memory with you ♡</div></div><div class="photo"><img src="month4-5.jpg" alt="Fourth month memory 5"><div class="caption">A memory with you ♡</div></div><div class="photo"><img src="month4-6.jpg" alt="Fourth month memory 6"><div class="caption">A memory with you ♡</div></div></div></section>
+<section class="card"><h2>Our Video Memories ♡</h2><p class="small">Little videos I want us to remember.</p>
+<div class="video-memory"><video class="couple-video" controls playsinline preload="metadata" src="month4-video1.mp4"></video><div class="caption">Our first video ♡</div></div>
+<div class="video-memory"><video class="couple-video" controls playsinline preload="metadata" src="month4-video2.mp4"></video><div class="caption">Our second video ♡</div></div></section>
+<section class="card center"><h2>Our Song for Month Four 🎵</h2><p><b>Our Fourth-Month Song ♡</b></p><audio class="music" controls loop preload="none" src="Month4.mp3"></audio><p class="small">Tap play to listen to our song.</p></section>
+<section class="card final center"><h2>Until Our Fifth Month...</h2><p>Four months down, and I hope we have so many more chapters to write together.</p><h2>I love you, Bear. ♡</h2><p>— Lancer</p><button class="btn secondary" onclick="home()">Return to our storybook</button></section>
+<div class="nav"><button class="btn secondary" onclick="home()">♡ Back to our chapters</button></div>
+</section>
 <footer>Made with love by Lancer ♡</footer></div>
 <script>
-function home(){document.getElementById('home').classList.remove('hidden');document.getElementById('chapter1').classList.add('hidden');document.getElementById('chapter2').classList.add('hidden');document.getElementById('chapter3').classList.add('hidden');window.scrollTo({top:0,behavior:'smooth'})}
-function openChapter(n){document.getElementById('home').classList.add('hidden');document.getElementById('chapter1').classList.add('hidden');document.getElementById('chapter2').classList.add('hidden');document.getElementById('chapter3').classList.add('hidden');document.getElementById(n==='1'?'chapter1':(n==='2'?'chapter2':'chapter3')).classList.remove('hidden');window.scrollTo({top:0,behavior:'smooth'})}
+function showSection(id){
+  document.querySelectorAll('#home, #chapter1, #chapter2, #chapter3, #chapter4').forEach(function(section){
+    section.classList.add('hidden');
+    section.querySelectorAll('audio, video').forEach(function(media){media.pause();});
+  });
+  document.getElementById(id).classList.remove('hidden');
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+function home(){showSection('home');}
+function openChapter(n){if(['1','2','3','4'].includes(String(n))) showSection('chapter'+n);}
 </script></body></html>
